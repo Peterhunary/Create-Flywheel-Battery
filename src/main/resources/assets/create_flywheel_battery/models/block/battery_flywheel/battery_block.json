@@ -1,0 +1,6 @@
+{
+	"parent": "create_flywheel_battery:block/battery_flywheel/battery_flywheel",
+	"loader": "neoforge:obj",
+	"flip_v": true,
+	"model": "create_flywheel_battery:models/block/battery_flywheel/battery_flywheel_shaftless.obj"
+}

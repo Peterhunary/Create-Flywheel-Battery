@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "create_flywheel_capacitor:actual_flywheel"
+        }
+      ]
+    }
+  ]
+}

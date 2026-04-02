@@ -1,0 +1,17 @@
+{
+  "variants": {
+    "axis=x": {
+      "model": "create_flywheel_battery:block/battery_flywheel/battery_block",
+      "x": 90,
+      "y": 90
+    },
+    "axis=y": {
+      "model": "create_flywheel_battery:block/battery_flywheel/battery_block"
+    },
+    "axis=z": {
+      "model": "create_flywheel_battery:block/battery_flywheel/battery_block",
+      "x": 90,
+      "y": 180
+    }
+  }
+}

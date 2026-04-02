@@ -1,0 +1,10 @@
+{
+	"parent": "block/block",
+	"ambientocclusion": false,
+	"textures": {
+		"0": "create_flywheel_battery:block/battery_flywheel",
+		"1": "create_flywheel_battery:block/axis",
+		"2": "create_flywheel_battery:block/axis_top",
+		"particle": "create_flywheel_battery:block/battery_flywheel"
+	}
+}

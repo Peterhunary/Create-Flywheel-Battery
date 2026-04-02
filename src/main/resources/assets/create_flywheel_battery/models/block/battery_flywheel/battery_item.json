@@ -1,0 +1,18 @@
+{
+	"parent": "create_flywheel_battery:block/battery_flywheel/battery_flywheel",
+	"loader": "neoforge:obj",
+	"flip_v": true,
+	"model": "create_flywheel_battery:models/block/battery_flywheel/battery_flywheel.obj",
+	"display": {
+        "gui": {
+        	"rotation": [ 30, 225, 0 ],
+            "translation": [ 0, 0, 0],
+            "scale":[ 0.4, 0.4, 0.4 ]
+        },
+		"fixed": {
+            "rotation": [ 90, 0, 0 ],
+            "translation": [ 0, 0, -1],
+            "scale":[ 0.375, 0.375, 0.375 ]
+        }
+    }
+}

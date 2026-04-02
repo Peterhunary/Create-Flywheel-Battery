@@ -1,0 +1,33 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="MIT"
+
+[[mods]]
+modId="create_flywheel_battery"
+version="1.0.0"
+displayName="Create: Flywheel Battery"
+description='Addon mod designed to add a variant of Flywheel which actually does stuff.'
+authors="Peterhun"
+
+
+# Dependencies
+[[dependencies.create_flywheel_battery]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.create_flywheel_battery]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.create_flywheel_battery]]
+modId = "create"
+type = "required"
+versionRange = "[6.0.0,)"
+ordering = "NONE"
+side = "BOTH"
